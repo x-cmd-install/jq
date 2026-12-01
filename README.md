@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,489 · **Forks**: 2,251 · **Open issues**: 2,382 · **Contributors**: 259
+- **Stars**: 36,513 · **Forks**: 2,253 · **Open issues**: 2,388 · **Contributors**: 259
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 762 · **Open PRs**: 152 · **Closed issues**: 2057 · **Open issues**: 325 · **Commits**: 1987
+- **Releases**: 16 · **Merged PRs**: 762 · **Open PRs**: 157 · **Closed issues**: 2057 · **Open issues**: 331 · **Commits**: 1987
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 4 | 44 | 0 | 17 | 0 |
-| last60d | 2026-10-01 | 0 | 25 | 62 | 8 | 18 | 32 |
-| 90d | 2026-09-01 | 0 | 39 | 67 | 11 | 19 | 47 |
-| last180d | 2026-06-03 | 1 | 59 | 77 | 31 | 19 | 66 |
-| 360d | 2025-12-05 | 1 | 98 | 88 | 56 | 27 | 121 |
-| last720d | 2024-12-10 | 3 | 200 | 97 | 127 | 38 | 239 |
+| 30d | 2026-11-01 | 0 | 0 | 48 | 0 | 23 | 0 |
+| last60d | 2026-10-02 | 0 | 25 | 67 | 8 | 24 | 32 |
+| 90d | 2026-09-02 | 0 | 39 | 71 | 11 | 25 | 47 |
+| last180d | 2026-06-04 | 1 | 59 | 82 | 31 | 25 | 66 |
+| 360d | 2025-12-06 | 1 | 98 | 93 | 56 | 33 | 121 |
+| last720d | 2024-12-11 | 3 | 200 | 102 | 127 | 44 | 239 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:51:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:09:21Z._

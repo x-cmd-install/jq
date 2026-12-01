@@ -32,7 +32,7 @@ x install jq
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install jq
 
 ## 流行度
 
-- **Star**: 36,489 · **Fork**: 2,251 · **开放 issue**: 2,382 · **贡献者**: 259
+- **Star**: 36,513 · **Fork**: 2,253 · **开放 issue**: 2,388 · **贡献者**: 259
 
 ## 累计统计
 
-- **发布数**: 16 · **已合并 PR**: 762 · **开放 PR**: 152 · **已关闭 issue**: 2057 · **开放 issue**: 325 · **提交数**: 1987
+- **发布数**: 16 · **已合并 PR**: 762 · **开放 PR**: 157 · **已关闭 issue**: 2057 · **开放 issue**: 331 · **提交数**: 1987
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 4 | 44 | 0 | 17 | 0 |
-| last60d | 2026-10-01 | 0 | 25 | 62 | 8 | 18 | 32 |
-| 90d | 2026-09-01 | 0 | 39 | 67 | 11 | 19 | 47 |
-| last180d | 2026-06-03 | 1 | 59 | 77 | 31 | 19 | 66 |
-| 360d | 2025-12-05 | 1 | 98 | 88 | 56 | 27 | 121 |
-| last720d | 2024-12-10 | 3 | 200 | 97 | 127 | 38 | 239 |
+| 30d | 2026-11-01 | 0 | 0 | 48 | 0 | 23 | 0 |
+| last60d | 2026-10-02 | 0 | 25 | 67 | 8 | 24 | 32 |
+| 90d | 2026-09-02 | 0 | 39 | 71 | 11 | 25 | 47 |
+| last180d | 2026-06-04 | 1 | 59 | 82 | 31 | 25 | 66 |
+| 360d | 2025-12-06 | 1 | 98 | 93 | 56 | 33 | 121 |
+| last720d | 2024-12-11 | 3 | 200 | 102 | 127 | 44 | 239 |
 
 ## Release 资产
 
@@ -108,4 +108,4 @@ jq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:51:31Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:09:22Z._
