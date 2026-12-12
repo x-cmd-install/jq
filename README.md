@@ -14,11 +14,11 @@ x install jq
 
 ## Code insight
 
-Total: **58,242** lines of code across **105** files in the top 5 languages.
+Total: **58,297** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 30,805 | 7,965 | 3,619 | 46 |
+| C | 30,860 | 7,968 | 3,619 | 46 |
 | Yaml | 19,214 | 52 | 2,749 | 11 |
 | CHeader | 4,196 | 766 | 517 | 33 |
 | Sh | 1,281 | 157 | 194 | 14 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `jq-1.8.2` (2026-06-20)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 36,713 · **Forks**: 2,279 · **Open issues**: 2,394 · **Contributors**: 286
+- **Stars**: 36,631 · **Forks**: 2,214 · **Open issues**: 2,394 · **Contributors**: 287
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 795 · **Open PRs**: 131 · **Closed issues**: 2075 · **Open issues**: 319 · **Commits**: 2020
+- **Releases**: 16 · **Merged PRs**: 799 · **Open PRs**: 133 · **Closed issues**: 2076 · **Open issues**: 318 · **Commits**: 2024
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 11 | 39 | 8 | 17 | 33 |
-| last60d | 2026-10-11 | 0 | 41 | 54 | 13 | 19 | 54 |
-| 90d | 2026-09-11 | 0 | 62 | 57 | 23 | 19 | 80 |
-| last180d | 2026-06-13 | 1 | 89 | 62 | 40 | 19 | 99 |
-| 360d | 2025-12-15 | 1 | 129 | 70 | 67 | 25 | 151 |
-| last720d | 2024-12-20 | 3 | 233 | 77 | 138 | 36 | 272 |
+| 30d | 2026-11-12 | 0 | 14 | 42 | 9 | 16 | 37 |
+| last60d | 2026-10-13 | 0 | 43 | 54 | 14 | 18 | 58 |
+| 90d | 2026-09-13 | 0 | 66 | 59 | 24 | 18 | 84 |
+| last180d | 2026-06-15 | 1 | 93 | 64 | 41 | 18 | 103 |
+| 360d | 2025-12-17 | 1 | 133 | 71 | 68 | 24 | 155 |
+| last720d | 2024-12-22 | 3 | 237 | 79 | 139 | 35 | 276 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:55:50Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:18:21Z._
