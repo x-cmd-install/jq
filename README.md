@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,631 · **Forks**: 2,214 · **Open issues**: 2,394 · **Contributors**: 287
+- **Stars**: 36,641 · **Forks**: 2,220 · **Open issues**: 2,394 · **Contributors**: 287
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 799 · **Open PRs**: 133 · **Closed issues**: 2076 · **Open issues**: 318 · **Commits**: 2024
+- **Releases**: 16 · **Merged PRs**: 799 · **Open PRs**: 138 · **Closed issues**: 2076 · **Open issues**: 318 · **Commits**: 2024
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 14 | 42 | 9 | 16 | 37 |
-| last60d | 2026-10-13 | 0 | 43 | 54 | 14 | 18 | 58 |
-| 90d | 2026-09-13 | 0 | 66 | 59 | 24 | 18 | 84 |
-| last180d | 2026-06-15 | 1 | 93 | 64 | 41 | 18 | 103 |
-| 360d | 2025-12-17 | 1 | 133 | 71 | 68 | 24 | 155 |
-| last720d | 2024-12-22 | 3 | 237 | 79 | 139 | 35 | 276 |
+| 30d | 2026-11-13 | 0 | 14 | 46 | 9 | 16 | 37 |
+| last60d | 2026-10-14 | 0 | 42 | 59 | 14 | 18 | 54 |
+| 90d | 2026-09-14 | 0 | 66 | 64 | 24 | 18 | 75 |
+| last180d | 2026-06-16 | 1 | 93 | 69 | 41 | 18 | 96 |
+| 360d | 2025-12-18 | 1 | 133 | 76 | 68 | 24 | 155 |
+| last720d | 2024-12-23 | 3 | 237 | 84 | 139 | 35 | 276 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:18:21Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:01:46Z._
