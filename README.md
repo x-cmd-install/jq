@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `jq-1.8.2` (2026-06-20)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 36,616 · **Forks**: 2,020 · **Open issues**: 2,395 · **Contributors**: 294
+- **Stars**: 36,619 · **Forks**: 2,022 · **Open issues**: 2,395 · **Contributors**: 294
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 808 · **Open PRs**: 137 · **Closed issues**: 2081 · **Open issues**: 314 · **Commits**: 2033
+- **Releases**: 16 · **Merged PRs**: 810 · **Open PRs**: 137 · **Closed issues**: 2081 · **Open issues**: 314 · **Commits**: 2035
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 18 | 49 | 10 | 13 | 46 |
-| last60d | 2026-10-20 | 0 | 40 | 61 | 15 | 16 | 63 |
-| 90d | 2026-09-20 | 0 | 70 | 67 | 26 | 16 | 84 |
-| last180d | 2026-06-22 | 0 | 100 | 70 | 42 | 16 | 105 |
-| 360d | 2025-12-24 | 1 | 142 | 76 | 70 | 22 | 164 |
-| last720d | 2024-12-29 | 3 | 244 | 84 | 142 | 33 | 285 |
+| 30d | 2026-11-20 | 0 | 20 | 46 | 6 | 10 | 48 |
+| last60d | 2026-10-21 | 0 | 41 | 61 | 15 | 16 | 65 |
+| 90d | 2026-09-21 | 0 | 72 | 67 | 26 | 16 | 86 |
+| last180d | 2026-06-23 | 0 | 102 | 70 | 41 | 16 | 107 |
+| 360d | 2025-12-25 | 1 | 144 | 76 | 70 | 22 | 166 |
+| last720d | 2024-12-30 | 3 | 246 | 84 | 142 | 33 | 285 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:22:05Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:56:40Z._
