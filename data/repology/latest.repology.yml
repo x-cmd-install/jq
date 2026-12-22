@@ -1,88 +1,26 @@
-- repo: crux_38
-  subrepo: contrib
+- repo: carbs
+  subrepo: community
   srcname: jq
+  visiblename: jq
+  version: "1.7"
+  origversion: null
+  status: outdated
+  summary: JSON parser and processor
+  maintainers:
+    - cem@carbslinux.org
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: main
+  srcname: jq
+  binname: jq
   visiblename: jq
   version: 1.8.2
-  origversion: null
+  origversion: 1.8.2-r1
   status: newest
-  summary: Lightweight and flexible command-line JSON processor
-  maintainers:
-    - tbier@posteo.de
-- repo: stalix_dev
-  srcname: bin/jq
-  binname: bin/jq
-  visiblename: bin/jq
-  version: 1.8.2
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: jq
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-12.el8_10
-  status: outdated
   summary: Command-line JSON processor
-  maintainers:
-    - packager@almalinux.org
   licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
-  categories:
-    - Unspecified
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: jq
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-8.el8
-  status: outdated
-  summary: Command-line JSON processor
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
-  categories:
-    - Unspecified
-- repo: apertis_v2023
-  subrepo: v2023/target
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-2.1+apertis1
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-- repo: crux_37
-  subrepo: contrib
-  srcname: jq
-  visiblename: jq
-  version: 1.7.1
-  origversion: null
-  status: outdated
-  summary: Lightweight and flexible command-line JSON processor
-  maintainers:
-    - tbier@posteo.de
-- repo: apertis_v2024
-  subrepo: v2024/target
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-2.1+deb12u3+apertis0
-  status: outdated
-  maintainers:
-    - czchen@debian.org
+    - MIT
 - repo: apertis_v2025
   subrepo: v2025/target
   srcname: jq
@@ -109,13 +47,128 @@
   status: outdated
   maintainers:
     - czchen@debian.org
-- repo: amazon_2
+- repo: apertis_v2027
+  subrepo: v2027dev1/target
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: 1.7.1
+  origversion: 1.7.1-6+deb13u1+apertis0
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+- repo: arch
+  subrepo: extra
+  srcname: jq
+  binname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: newest
+  summary: Command-line JSON processor
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: main
+  srcname: jq
+  binname: jq-devel
+  visiblename: jq-devel
+  version: 1.8.2
+  origversion: 1.8.2-r1
+  status: newest
+  summary: Command-line JSON processor (development files)
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: main
+  srcname: jq
+  binname: jq-doc
+  visiblename: jq-doc
+  version: 1.8.2
+  origversion: 1.8.2-r1
+  status: newest
+  summary: Command-line JSON processor (documentation)
+  licenses:
+    - MIT
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: "1.6"
+  origversion: 1.6-1
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - universe/misc
+- repo: kiss_community
+  subrepo: community
+  srcname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: null
+  status: newest
+  maintainers:
+    - prathamin@proton.me
+- repo: aur
+  srcname: jq-git
+  binname: jq-git
+  visiblename: jq-git
+  version: 1.7.1.r83.g588ff187
+  origversion: 1.7.1.r83.g588ff187-1
+  status: rolling
+  summary: Command-line JSON processor
+  maintainers:
+    - a821@aur
+  licenses:
+    - custom
+- repo: artix
+  subrepo: world
+  srcname: jq
+  binname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: newest
+  summary: Command-line JSON processor
+  licenses:
+    - MIT
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: jq
   visiblename: jq
   version: "1.6"
-  origversion: 1.6-17.amzn2.0.1
+  origversion: 1.6-9.el8_10
   status: outdated
   summary: Command-line JSON processor
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - MIT and ASL 2.0 and CC-BY and GPLv3
+  categories:
+    - Unspecified
+- repo: almalinux_9
+  subrepo: BaseOS
+  srcname: jq
+  binnames:
+    - jq-debugsource
+    - jq-debuginfo
+    - jq-devel
+    - jq
+  visiblename: jq
+  version: "1.6"
+  origversion: 1.6-21.el9_9
+  status: outdated
+  summary: Command-line JSON processor
+  maintainers:
+    - packager@almalinux.org
   licenses:
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
@@ -217,21 +270,12 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: scoop
-  subrepo: main
-  binname: jq
-  visiblename: jq
-  version: 1.8.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: almalinux_8
   subrepo: AppStream
   srcname: jq
   visiblename: jq
   version: "1.6"
-  origversion: 1.6-9.el8_10
+  origversion: 1.6-12.el8_10
   status: outdated
   summary: Command-line JSON processor
   maintainers:
@@ -240,17 +284,12 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: almalinux_9
-  subrepo: BaseOS
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: jq
-  binnames:
-    - jq-debugsource
-    - jq-debuginfo
-    - jq-devel
-    - jq
   visiblename: jq
   version: "1.6"
-  origversion: 1.6-21.el9_9
+  origversion: 1.6-8.el8
   status: outdated
   summary: Command-line JSON processor
   maintainers:
@@ -259,45 +298,6 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: alpine_3_17
-  subrepo: main
-  srcname: jq
-  binname: jq-dev
-  visiblename: jq-dev
-  version: "1.6"
-  origversion: 1.6-r2
-  status: outdated
-  summary: A lightweight and flexible command-line JSON processor (development files)
-  maintainers:
-    - jomat+alpinebuild@jmt.gr
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: main
-  srcname: jq
-  binname: jq
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-r2
-  status: outdated
-  summary: A lightweight and flexible command-line JSON processor
-  maintainers:
-    - jomat+alpinebuild@jmt.gr
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: main
-  srcname: jq
-  binname: jq-doc
-  visiblename: jq-doc
-  version: "1.6"
-  origversion: 1.6-r2
-  status: outdated
-  summary: A lightweight and flexible command-line JSON processor (documentation)
-  maintainers:
-    - jomat+alpinebuild@jmt.gr
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: main
   srcname: jq
@@ -350,17 +350,6 @@
     - alpine@ptrcnull.me
   licenses:
     - MIT
-- repo: amazon_2
-  srcname: jq
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-17.amzn2.0.2
-  status: outdated
-  summary: Command-line JSON processor
-  licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
-  categories:
-    - Unspecified
 - repo: alpine_3_19
   subrepo: main
   srcname: jq
@@ -504,84 +493,118 @@
     - alpine@ptrcnull.me
   licenses:
     - MIT
-- repo: aosc
-  srcname: app-devel/jq
+- repo: alpine_3_23
+  subrepo: main
+  srcname: jq
   binname: jq
   visiblename: jq
   version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: main
+  srcname: jq
+  binname: jq-dev
+  visiblename: jq-dev
+  version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor (development files)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: main
+  srcname: jq
+  binname: jq-doc
+  visiblename: jq-doc
+  version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor (documentation)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: jq
+  binname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: jq
+  binname: jq-dev
+  visiblename: jq-dev
+  version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor (development files)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: jq
+  binname: jq-doc
+  visiblename: jq-doc
+  version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor (documentation)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: jq
+  binname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: jq
+  binname: jq-dev
+  visiblename: jq-dev
+  version: 1.8.2
+  origversion: 1.8.2-r0
+  status: newest
+  summary: A lightweight and flexible command-line JSON processor (development files)
+  maintainers:
+    - alpine@ptrcnull.me
+  licenses:
+    - MIT
+- repo: homebrew
+  srcname: jq
+  visiblename: jq
+  version: HEAD
   origversion: null
-  status: newest
-  summary: Command-line JSON processor
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
-- repo: alpine_3_23
-  subrepo: main
-  srcname: jq
-  binname: jq
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-r0
-  status: newest
-  summary: A lightweight and flexible command-line JSON processor
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: jq
-  binname: jq-dev
-  visiblename: jq-dev
-  version: 1.8.2
-  origversion: 1.8.2-r0
-  status: newest
-  summary: A lightweight and flexible command-line JSON processor (development files)
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: jq
-  binname: jq-doc
-  visiblename: jq-doc
-  version: 1.8.2
-  origversion: 1.8.2-r0
-  status: newest
-  summary: A lightweight and flexible command-line JSON processor (documentation)
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: main
-  srcname: jq
-  binname: jq
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-r0
-  status: newest
-  summary: A lightweight and flexible command-line JSON processor
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: main
-  srcname: jq
-  binname: jq-dev
-  visiblename: jq-dev
-  version: 1.8.2
-  origversion: 1.8.2-r0
-  status: newest
-  summary: A lightweight and flexible command-line JSON processor (development files)
-  maintainers:
-    - alpine@ptrcnull.me
-  licenses:
-    - MIT
-- repo: alpine_3_24
+  status: rolling
+  summary: Lightweight and flexible command-line JSON processor
+- repo: alpine_3_25
   subrepo: main
   srcname: jq
   binname: jq-doc
@@ -671,65 +694,66 @@
     - BSD
   categories:
     - Development/Other
-- repo: apertis_v2027
-  subrepo: v2027dev1/target
+- repo: amazon_2
+  srcname: jq
+  visiblename: jq
+  version: "1.6"
+  origversion: 1.6-17.amzn2.0.1
+  status: outdated
+  summary: Command-line JSON processor
+  licenses:
+    - MIT and ASL 2.0 and CC-BY and GPLv3
+  categories:
+    - Unspecified
+- repo: amazon_2
+  srcname: jq
+  visiblename: jq
+  version: "1.6"
+  origversion: 1.6-17.amzn2.0.2
+  status: outdated
+  summary: Command-line JSON processor
+  licenses:
+    - MIT and ASL 2.0 and CC-BY and GPLv3
+  categories:
+    - Unspecified
+- repo: aosc
+  srcname: app-devel/jq
+  binname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Command-line JSON processor
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
+- repo: apertis_v2023
+  subrepo: v2023/target
   srcname: jq
   binnames:
     - jq
     - libjq1
     - libjq-dev
   visiblename: jq
-  version: 1.7.1
-  origversion: 1.7.1-6+deb13u1+apertis0
+  version: "1.6"
+  origversion: 1.6-2.1+apertis1
   status: outdated
   maintainers:
     - czchen@debian.org
-- repo: arch
-  subrepo: extra
+- repo: apertis_v2024
+  subrepo: v2024/target
   srcname: jq
-  binname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
   visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: newest
-  summary: Command-line JSON processor
-  licenses:
-    - MIT
-- repo: aur
-  srcname: jq-git
-  binname: jq-git
-  visiblename: jq-git
-  version: 1.7.1.r83.g588ff187
-  origversion: 1.7.1.r83.g588ff187-1
-  status: rolling
-  summary: Command-line JSON processor
-  maintainers:
-    - a821@aur
-  licenses:
-    - custom
-- repo: artix
-  subrepo: world
-  srcname: jq
-  binname: jq
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: newest
-  summary: Command-line JSON processor
-  licenses:
-    - MIT
-- repo: carbs
-  subrepo: community
-  srcname: jq
-  visiblename: jq
-  version: "1.7"
-  origversion: null
+  version: "1.6"
+  origversion: 1.6-2.1+deb12u3+apertis0
   status: outdated
-  summary: JSON parser and processor
   maintainers:
-    - cem@carbslinux.org
-  licenses:
-    - MIT
+    - czchen@debian.org
 - repo: centos_stream_8
   subrepo: AppStream
   srcname: jq
@@ -800,16 +824,6 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: crux_38
-  subrepo: compat-32
-  srcname: jq-32
-  visiblename: jq-32
-  version: 1.8.2
-  origversion: null
-  status: newest
-  summary: Lightweight and flexible command-line JSON processor
-  maintainers:
-    - compat-32-ports@crux.nu
 - repo: centos_stream_8
   subrepo: AppStream
   srcname: jq
@@ -862,21 +876,6 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: openkylin_3_0
-  subrepo: huanghe/main
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: 1.8.1
-  origversion: 1.8.1-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - utils
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: jq
@@ -1086,54 +1085,21 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: chimera
-  subrepo: main
-  srcname: jq
-  binname: jq
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-r1
-  status: newest
-  summary: Command-line JSON processor
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: main
-  srcname: jq
-  binname: jq-devel
-  visiblename: jq-devel
-  version: 1.8.2
-  origversion: 1.8.2-r1
-  status: newest
-  summary: Command-line JSON processor (development files)
-  licenses:
-    - MIT
-- repo: openkylin_3_0
-  subrepo: huanghe-proposed/main
+- repo: ibmi
   srcname: jq
   binnames:
     - jq
     - libjq1
-    - libjq-dev
+    - jq-devel
   visiblename: jq
   version: 1.8.1
-  origversion: 1.8.1-ok1
+  origversion: 1.8.1-2
   status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - utils
-- repo: chimera
-  subrepo: main
-  srcname: jq
-  binname: jq-doc
-  visiblename: jq-doc
-  version: 1.8.2
-  origversion: 1.8.2-r1
-  status: newest
-  summary: Command-line JSON processor (documentation)
+  summary: Lightweight and flexible command-line JSON processor
   licenses:
-    - MIT
+    - MIT and ISC and ICU and CC-BY-3.0
+  categories:
+    - Unspecified
 - repo: chimera
   subrepo: main
   srcname: jq
@@ -1171,6 +1137,36 @@
   summary: Lightweight and flexible command-line JSON processor
   maintainers:
     - compat-32-ports@crux.nu
+- repo: crux_37
+  subrepo: contrib
+  srcname: jq
+  visiblename: jq
+  version: 1.7.1
+  origversion: null
+  status: outdated
+  summary: Lightweight and flexible command-line JSON processor
+  maintainers:
+    - tbier@posteo.de
+- repo: crux_38
+  subrepo: compat-32
+  srcname: jq-32
+  visiblename: jq-32
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Lightweight and flexible command-line JSON processor
+  maintainers:
+    - compat-32-ports@crux.nu
+- repo: crux_38
+  subrepo: contrib
+  srcname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Lightweight and flexible command-line JSON processor
+  maintainers:
+    - tbier@posteo.de
 - repo: cygwin
   srcname: jq
   binname: jq
@@ -1258,21 +1254,6 @@
   categories:
     - misc
 - repo: debian_12
-  subrepo: bookworm/main
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-2.1+deb12u2
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: debian_12
   subrepo: bookworm-security/main
   srcname: jq
   binnames:
@@ -1287,8 +1268,23 @@
     - czchen@debian.org
   categories:
     - misc
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: "1.6"
+  origversion: 1.6-2.1+deb12u2
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: debian_13
-  subrepo: trixie/main
+  subrepo: trixie-security/main
   srcname: jq
   binnames:
     - jq
@@ -1303,7 +1299,7 @@
   categories:
     - misc
 - repo: debian_13
-  subrepo: trixie-security/main
+  subrepo: trixie/main
   srcname: jq
   binnames:
     - jq
@@ -1527,8 +1523,8 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-text
-- repo: fedora_39
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: jq
   binnames:
     - jq
@@ -1536,12 +1532,12 @@
     - jq-debuginfo
     - jq-debugsource
   visiblename: jq
-  version: "1.6"
-  origversion: 1.6-17.fc39
+  version: 1.7.1
+  origversion: 1.7.1-7.fc40
   status: outdated
   summary: Command-line JSON processor
   licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
+    - MIT AND ICU AND CC-BY-3.0
   categories:
     - Unspecified
 - repo: fedora_40
@@ -1561,23 +1557,21 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: fedora_40
-  subrepo: updates
+- repo: kali_rolling
+  subrepo: main
   srcname: jq
   binnames:
     - jq
-    - jq-devel
-    - jq-debuginfo
-    - jq-debugsource
+    - libjq1
+    - libjq-dev
   visiblename: jq
-  version: 1.7.1
-  origversion: 1.7.1-7.fc40
-  status: outdated
-  summary: Command-line JSON processor
-  licenses:
-    - MIT AND ICU AND CC-BY-3.0
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: newest
+  maintainers:
+    - czchen@debian.org
   categories:
-    - Unspecified
+    - misc
 - repo: fedora_41
   subrepo: release
   srcname: jq
@@ -1609,21 +1603,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: jq
-  binnames:
-    - jq
-    - jq-devel
-  visiblename: jq
-  version: 1.7.1
-  origversion: 1.7.1-12.fc43
-  status: legacy
-  summary: Command-line JSON processor
-  licenses:
-    - MIT AND ICU AND CC-BY-3.0
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: jq
   binnames:
@@ -1633,6 +1612,21 @@
   version: 1.8.1
   origversion: 1.8.1-3.fc43
   status: outdated
+  summary: Command-line JSON processor
+  licenses:
+    - MIT AND ICU AND CC-BY-3.0
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: jq
+  binnames:
+    - jq
+    - jq-devel
+  visiblename: jq
+  version: 1.7.1
+  origversion: 1.7.1-12.fc43
+  status: legacy
   summary: Command-line JSON processor
   licenses:
     - MIT AND ICU AND CC-BY-3.0
@@ -1703,7 +1697,7 @@
   binname: jq
   visiblename: textproc/jq
   version: 1.8.2
-  origversion: null
+  origversion: 1.8.2_1
   status: newest
   summary: Lightweight and flexible command-line JSON processor
   maintainers:
@@ -1749,52 +1743,6 @@
   origversion: null
   status: newest
   summary: Lightweight and flexible command-line JSON processor
-- repo: homebrew
-  srcname: jq
-  visiblename: jq
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Lightweight and flexible command-line JSON processor
-- repo: ibmi
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - jq-devel
-  visiblename: jq
-  version: 1.8.1
-  origversion: 1.8.1-2
-  status: outdated
-  summary: Lightweight and flexible command-line JSON processor
-  licenses:
-    - MIT and ISC and ICU and CC-BY-3.0
-  categories:
-    - Unspecified
-- repo: kali_rolling
-  subrepo: main
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: newest
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: kiss_community
-  subrepo: community
-  srcname: jq
-  visiblename: jq
-  version: 1.8.2
-  origversion: null
-  status: newest
-  maintainers:
-    - prathamin@proton.me
 - repo: liguros_stable
   srcname: app-misc/jq
   visiblename: app-misc/jq
@@ -1873,22 +1821,6 @@
   categories:
     - sysutils
 - repo: mageia_10
-  subrepo: core/updates
-  srcname: jq
-  binnames:
-    - jq
-    - lib64jq1
-    - lib64jq-devel
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-1.mga10
-  status: newest
-  summary: Command-line JSON processor
-  licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
-  categories:
-    - System/Base
-- repo: mageia_10
   subrepo: core/release
   srcname: jq
   binnames:
@@ -1899,6 +1831,22 @@
   version: 1.8.1
   origversion: 1.8.1-2.mga10
   status: legacy
+  summary: Command-line JSON processor
+  licenses:
+    - MIT and ASL 2.0 and CC-BY and GPLv3
+  categories:
+    - System/Base
+- repo: mageia_10
+  subrepo: core/updates
+  srcname: jq
+  binnames:
+    - jq
+    - lib64jq1
+    - lib64jq-devel
+  visiblename: jq
+  version: 1.8.2
+  origversion: 1.8.2-1.mga10
+  status: newest
   summary: Command-line JSON processor
   licenses:
     - MIT and ASL 2.0 and CC-BY and GPLv3
@@ -2061,6 +2009,20 @@
     - hello+nixpkgs@j-k.io
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Lightweight and flexible command-line JSON processor
+  maintainers:
+    - 7c6f434c@mail.ru
+    - artturin@artturin.com
+    - n@monade.li
+    - hello+nixpkgs@j-k.io
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: jq
   visiblename: jq
@@ -2087,23 +2049,6 @@
     - stu.ports@spacehopper.org
   categories:
     - textproc
-- repo: openeuler_22_03_lts_sp1
-  srcname: jq
-  binnames:
-    - jq
-    - jq-devel
-    - jq-help
-    - jq-debuginfo
-    - jq-debugsource
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-2.oe2203sp1
-  status: outdated
-  summary: A lightweight and flexible command-line JSON processor
-  licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: jq
   binnames:
@@ -2288,6 +2233,36 @@
     - packaging@lists.openkylin.top
   categories:
     - utils
+- repo: openkylin_3_0
+  subrepo: huanghe/main
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: 1.8.1
+  origversion: 1.8.1-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - utils
+- repo: openkylin_3_0
+  subrepo: huanghe-proposed/main
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: 1.8.1
+  origversion: 1.8.1-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - utils
 - repo: openmamba
   subrepo: base
   srcname: jq
@@ -2344,6 +2319,26 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - System/Base
+- repo: rosa_2019_1
+  subrepo: main/release
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-devel
+    - jq-debuginfo
+    - jq-debugsource
+  visiblename: jq
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: newest
+  summary: Command-line JSON processor
+  maintainers:
+    - a.proklov@rosa.ru
+  licenses:
+    - MIT
+  categories:
+    - Development/Tools
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: jq
@@ -2433,7 +2428,7 @@
     - libjq-devel
   visiblename: jq
   version: 1.8.2
-  origversion: 1.8.2-3.1
+  origversion: 1.8.2-3.2
   status: newest
   summary: A lightweight and flexible command-line JSON processor
   licenses:
@@ -2476,20 +2471,6 @@
     - markoratkaj@gmail.com
   categories:
     - utils
-- repo: rocky_8
-  subrepo: AppStream
-  srcname: jq
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-11.el8_10
-  status: outdated
-  summary: Command-line JSON processor
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
-  categories:
-    - Unspecified
 - repo: pacstall
   srcname: jq-bin
   binname: jq-bin
@@ -2500,32 +2481,6 @@
   summary: Lightweight and flexible command-line JSON processor
   maintainers:
     - donnisnoni@outlook.com
-- repo: parabola
-  subrepo: extra
-  srcname: jq
-  binname: jq
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: newest
-  summary: Command-line JSON processor
-  licenses:
-    - MIT
-- repo: pardus_21
-  subrepo: updates/main
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-2.1+deb11u3
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: pardus_21
   subrepo: main
   srcname: jq
@@ -2536,6 +2491,21 @@
   visiblename: jq
   version: "1.6"
   origversion: 1.6-2.1
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: pardus_21
+  subrepo: updates/main
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: "1.6"
+  origversion: 1.6-2.1+deb11u3
   status: outdated
   maintainers:
     - czchen@debian.org
@@ -2584,9 +2554,9 @@
   subrepo: main
   srcname: programming/misc/jq
   visiblename: jq
-  version: "1.6"
+  version: 1.8.2
   origversion: null
-  status: outdated
+  status: newest
   summary: lightweight and flexible command-line JSON processor
   maintainers:
     - admins@pisilinux.org
@@ -2736,6 +2706,20 @@
   srcname: jq
   visiblename: jq
   version: "1.6"
+  origversion: 1.6-11.el8_10
+  status: outdated
+  summary: Command-line JSON processor
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - MIT and ASL 2.0 and CC-BY and GPLv3
+  categories:
+    - Unspecified
+- repo: rocky_8
+  subrepo: AppStream
+  srcname: jq
+  visiblename: jq
+  version: "1.6"
   origversion: 1.6-12.el8_10
   status: outdated
   summary: Command-line JSON processor
@@ -2792,26 +2776,6 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-- repo: rosa_2019_1
-  subrepo: main/release
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-devel
-    - jq-debuginfo
-    - jq-debugsource
-  visiblename: jq
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: newest
-  summary: Command-line JSON processor
-  maintainers:
-    - a.proklov@rosa.ru
-  licenses:
-    - MIT
-  categories:
-    - Development/Tools
 - repo: rosa_13
   subrepo: main/release
   srcname: jq
@@ -2832,6 +2796,15 @@
     - MIT
   categories:
     - Development/Tools
+- repo: scoop
+  subrepo: main
+  binname: jq
+  visiblename: jq
+  version: 1.8.2
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: serenityos
   srcname: jq
   visiblename: jq
@@ -2869,6 +2842,34 @@
   status: newest
   maintainers:
     - volkerdi@slackware.com
+- repo: slitaz_i486
+  srcname: jq
+  binname: jq
+  visiblename: jq
+  version: "1.6"
+  origversion: null
+  status: outdated
+  summary: A lightweight and flexible command-line JSON processor.
+  maintainers:
+    - nneul@neulinger.org
+  licenses:
+    - MIT
+  categories:
+    - utilities
+- repo: slitaz_x86_64
+  srcname: jq
+  binname: jq
+  visiblename: jq
+  version: "1.6"
+  origversion: null
+  status: outdated
+  summary: A lightweight and flexible command-line JSON processor.
+  maintainers:
+    - nneul@neulinger.org
+  licenses:
+    - MIT
+  categories:
+    - utilities
 - repo: solus
   srcname: jq
   binname: jq
@@ -2932,6 +2933,17 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: stalix_dev
+  srcname: bin/jq
+  binname: bin/jq
+  visiblename: bin/jq
+  version: 1.8.2
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: starkos
   subrepo: main
   srcname: jq
@@ -2978,21 +2990,6 @@
   categories:
     - Unspecified
 - repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: "1.6"
-  origversion: 1.6-1
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_20_04
   subrepo: focal-updates/main
   srcname: jq
   binnames:
@@ -3016,7 +3013,7 @@
     - libjq-dev
   visiblename: jq
   version: "1.6"
-  origversion: 1.6-2.1ubuntu3.2
+  origversion: 1.6-2.1ubuntu3.4
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3038,6 +3035,21 @@
   categories:
     - misc
 - repo: ubuntu_24_04
+  subrepo: noble-updates/main
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: 1.7.1
+  origversion: 1.7.1-3ubuntu0.24.04.4
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - misc
+- repo: ubuntu_24_04
   subrepo: noble/main
   srcname: jq
   binnames:
@@ -3047,21 +3059,6 @@
   visiblename: jq
   version: 1.7.1
   origversion: 1.7.1-3build1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - misc
-- repo: ubuntu_24_04
-  subrepo: noble-updates/main
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: 1.7.1
-  origversion: 1.7.1-3ubuntu0.24.04.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3128,6 +3125,21 @@
   categories:
     - misc
 - repo: ubuntu_26_04
+  subrepo: resolute-updates/main
+  srcname: jq
+  binnames:
+    - jq
+    - libjq1
+    - libjq-dev
+  visiblename: jq
+  version: 1.8.1
+  origversion: 1.8.1-4ubuntu2.2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - misc
+- repo: ubuntu_26_04
   subrepo: resolute/main
   srcname: jq
   binnames:
@@ -3137,21 +3149,6 @@
   visiblename: jq
   version: 1.8.1
   origversion: 1.8.1-4ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - misc
-- repo: ubuntu_26_04
-  subrepo: resolute-updates/main
-  srcname: jq
-  binnames:
-    - jq
-    - libjq1
-    - libjq-dev
-  visiblename: jq
-  version: 1.8.1
-  origversion: 1.8.1-4ubuntu2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3220,7 +3217,7 @@
   version: 1.8.2
   origversion: 1.8.2-1
   status: newest
-  summary: Lightweight and flexible command-line JSON processor
+  summary: Command-line JSON processor
   maintainers:
     - wonkru-dev@proton.me
 - repo: wikidata
@@ -3232,18 +3229,6 @@
   summary: command-line JSON processor
   licenses:
     - MIT License
-- repo: amazon_2
-  srcname: jq
-  visiblename: jq
-  version: "1.5"
-  origversion: 1.5-1.amzn2
-  status: legacy
-  summary: Command-line JSON processor
-  licenses:
-    - MIT and ASL 2.0 and CC-BY and GPLv3
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: amazon_1
   subrepo: main
   srcname: jq
@@ -3274,6 +3259,18 @@
   visiblename: jq
   version: "1.5"
   origversion: 1.5-1.amzn2.0.3
+  status: legacy
+  summary: Command-line JSON processor
+  licenses:
+    - MIT and ASL 2.0 and CC-BY and GPLv3
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: jq
+  visiblename: jq
+  version: "1.5"
+  origversion: 1.5-1.amzn2
   status: legacy
   summary: Command-line JSON processor
   licenses:
@@ -3357,23 +3354,6 @@
     - MIT and ASL 2.0 and CC-BY and GPLv3
   categories:
     - Unspecified
-  vulnerable: true
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: jq
-  binnames:
-    - jq
-    - libjq-dev
-    - libjq1
-  visiblename: jq
-  version: "1.5"
-  origversion: 1.5+dfsg-2
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-    - simon@iodev.org
-  categories:
-    - utils
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty-updates/universe
