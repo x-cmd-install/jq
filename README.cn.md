@@ -48,22 +48,22 @@ x install jq
 
 ## 流行度
 
-- **Star**: 36,628 · **Fork**: 2,024 · **开放 issue**: 2,395 · **贡献者**: 295
+- **Star**: 36,637 · **Fork**: 2,030 · **开放 issue**: 2,396 · **贡献者**: 295
 
 ## 累计统计
 
-- **发布数**: 16 · **已合并 PR**: 811 · **开放 PR**: 137 · **已关闭 issue**: 2081 · **开放 issue**: 314 · **提交数**: 2036
+- **发布数**: 16 · **已合并 PR**: 811 · **开放 PR**: 144 · **已关闭 issue**: 2081 · **开放 issue**: 315 · **提交数**: 2036
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 20 | 46 | 6 | 10 | 49 |
-| last60d | 2026-10-22 | 0 | 41 | 61 | 15 | 16 | 56 |
-| 90d | 2026-09-22 | 0 | 73 | 67 | 26 | 16 | 85 |
-| last180d | 2026-06-24 | 0 | 103 | 70 | 41 | 16 | 108 |
-| 360d | 2025-12-26 | 1 | 145 | 76 | 70 | 22 | 167 |
-| last720d | 2024-12-31 | 3 | 247 | 84 | 142 | 33 | 286 |
+| 30d | 2026-11-22 | 0 | 20 | 52 | 6 | 11 | 49 |
+| last60d | 2026-10-23 | 0 | 39 | 68 | 14 | 17 | 56 |
+| 90d | 2026-09-23 | 0 | 73 | 74 | 26 | 17 | 85 |
+| last180d | 2026-06-25 | 0 | 103 | 77 | 41 | 17 | 108 |
+| 360d | 2025-12-27 | 1 | 145 | 83 | 70 | 23 | 167 |
+| last720d | 2025-01-01 | 3 | 247 | 91 | 142 | 34 | 286 |
 
 ## Release 资产
 
@@ -99,6 +99,25 @@ x install jq
 | [jq-windows-i386.exe](https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-i386.exe) | 1.0 MiB | `native/win/x64` |
 | [sha256sum.txt](https://github.com/jqlang/jq/releases/download/jq-1.8.2/sha256sum.txt) | 2.2 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/jq) 上共有 **252** 个发行版报告此项目。**96** 个 ✅ 已是最新上游版本，**143** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.8.2` | ✅ latest |
+| Debian 14 | `1.8.2` | ✅ latest |
+| Debian 13 | `1.7.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.8.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.7.1` | ⚠️ outdated |
+| Arch | `1.8.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `1.8.2` | ✅ latest |
+| Nix unstable | `1.8.2` | ✅ latest |
+| Void | `1.8.2` | ✅ latest |
+| Alpine edge | `1.8.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.8.2` | ✅ latest |
+
 ## 改进这些数据
 
 jq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jq` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +127,4 @@ jq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:37:06Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:24:08Z._

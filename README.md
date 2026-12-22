@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,628 · **Forks**: 2,024 · **Open issues**: 2,395 · **Contributors**: 295
+- **Stars**: 36,637 · **Forks**: 2,030 · **Open issues**: 2,396 · **Contributors**: 295
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 811 · **Open PRs**: 137 · **Closed issues**: 2081 · **Open issues**: 314 · **Commits**: 2036
+- **Releases**: 16 · **Merged PRs**: 811 · **Open PRs**: 144 · **Closed issues**: 2081 · **Open issues**: 315 · **Commits**: 2036
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 20 | 46 | 6 | 10 | 49 |
-| last60d | 2026-10-22 | 0 | 41 | 61 | 15 | 16 | 56 |
-| 90d | 2026-09-22 | 0 | 73 | 67 | 26 | 16 | 85 |
-| last180d | 2026-06-24 | 0 | 103 | 70 | 41 | 16 | 108 |
-| 360d | 2025-12-26 | 1 | 145 | 76 | 70 | 22 | 167 |
-| last720d | 2024-12-31 | 3 | 247 | 84 | 142 | 33 | 286 |
+| 30d | 2026-11-22 | 0 | 20 | 52 | 6 | 11 | 49 |
+| last60d | 2026-10-23 | 0 | 39 | 68 | 14 | 17 | 56 |
+| 90d | 2026-09-23 | 0 | 73 | 74 | 26 | 17 | 85 |
+| last180d | 2026-06-25 | 0 | 103 | 77 | 41 | 17 | 108 |
+| 360d | 2025-12-27 | 1 | 145 | 83 | 70 | 23 | 167 |
+| last720d | 2025-01-01 | 3 | 247 | 91 | 142 | 34 | 286 |
 
 ## Release assets
 
@@ -99,6 +99,25 @@ Lowest-scoring checks:
 | [jq-windows-i386.exe](https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-i386.exe) | 1.0 MiB | `native/win/x64` |
 | [sha256sum.txt](https://github.com/jqlang/jq/releases/download/jq-1.8.2/sha256sum.txt) | 2.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **252** distros on [repology.org](https://repology.org/project/jq). **96** are ✅ on the latest upstream release, **143** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.8.2` | ✅ latest |
+| Debian 14 | `1.8.2` | ✅ latest |
+| Debian 13 | `1.7.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.8.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.7.1` | ⚠️ outdated |
+| Arch | `1.8.2` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `1.8.2` | ✅ latest |
+| Nix unstable | `1.8.2` | ✅ latest |
+| Void | `1.8.2` | ✅ latest |
+| Alpine edge | `1.8.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.8.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +127,4 @@ Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:37:05Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:24:07Z._
