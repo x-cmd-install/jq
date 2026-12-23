@@ -1,0 +1,358 @@
+about:
+  description: "Command-line JSON processor"
+  license: NOASSERTION
+  homepage: https://jqlang.org
+  head: 5971d49
+  archived: false
+  latestVersion: "jq-1.8.2"
+  latestRelease: "jq-1.8.2"
+  latestPrerelease: "jq-1.7rc2"
+  collectedAt: 2026-12-23T06:42:26Z
+timeline:
+  created: 2012-07-18
+  lastCommit: 2026-12-22
+  lastVersion: 2026-06-20
+  lastRelease: 2026-06-20
+  lastPrerelease: 2023-08-27
+popularity:
+  star: 36663
+  watcher: 410
+  fork: 2043
+  release: 16
+  contributor: 296
+  pullRequest: 1401
+  issue: 2396
+language:
+  C: 554067
+  Shell: 53277
+  M4: 44258
+  Yacc: 22363
+  Makefile: 10552
+  jq: 10402
+  C++: 10133
+  Lex: 4518
+  PowerShell: 1444
+  Python: 1000
+  Dockerfile: 713
+totalBytes: 712727
+recent:
+  last30d:
+    since: 2026-11-23
+    release: 0
+    mergedPR: 23
+    openPR: 54
+    closedIssue: 6
+    openIssue: 11
+    commit: 52
+  last60d:
+    since: 2026-10-24
+    release: 0
+    mergedPR: 41
+    openPR: 71
+    closedIssue: 14
+    openIssue: 17
+    commit: 59
+  last90d:
+    since: 2026-09-24
+    release: 0
+    mergedPR: 76
+    openPR: 76
+    closedIssue: 25
+    openIssue: 17
+    commit: 88
+  last180d:
+    since: 2026-06-26
+    release: 0
+    mergedPR: 106
+    openPR: 80
+    closedIssue: 40
+    openIssue: 17
+    commit: 111
+  last360d:
+    since: 2025-12-28
+    release: 1
+    mergedPR: 148
+    openPR: 86
+    closedIssue: 70
+    openIssue: 23
+    commit: 170
+  last720d:
+    since: 2025-01-02
+    release: 3
+    mergedPR: 250
+    openPR: 94
+    closedIssue: 142
+    openIssue: 34
+    commit: 289
+total:
+  release: 16
+  mergedPR: 814
+  openPR: 147
+  closedIssue: 2081
+  openIssue: 315
+  commit: 2039
+---
+path: /home/runner/.x-repo/github.com/jqlang/jq
+collectedAt: 2026-12-23T06:42:28Z
+loc:
+  C:
+    code: 30877
+    comments: 7983
+    blanks: 3621
+    files: 46
+  Yaml:
+    code: 19235
+    comments: 52
+    blanks: 2749
+    files: 11
+  CHeader:
+    code: 4193
+    comments: 766
+    blanks: 517
+    files: 33
+  Sh:
+    code: 1297
+    comments: 158
+    blanks: 195
+    files: 14
+  Happy:
+    code: 900
+    comments: 0
+    blanks: 71
+    files: 1
+  M4:
+    code: 438
+    comments: 341
+    blanks: 79
+    files: 8
+  Cpp:
+    code: 319
+    comments: 12
+    blanks: 14
+    files: 2
+  Python:
+    code: 315
+    comments: 17
+    blanks: 77
+    files: 5
+  Jinja2:
+    code: 278
+    comments: 0
+    blanks: 15
+    files: 6
+  Automake:
+    code: 190
+    comments: 39
+    blanks: 53
+    files: 1
+  Css:
+    code: 94
+    comments: 0
+    blanks: 22
+    files: 1
+  RPMSpecfile:
+    code: 51
+    comments: 6
+    blanks: 12
+    files: 1
+  Html:
+    code: 38
+    comments: 0
+    blanks: 7
+    files: 1
+  PowerShell:
+    code: 37
+    comments: 1
+    blanks: 2
+    files: 1
+  JavaScript:
+    code: 34
+    comments: 0
+    blanks: 0
+    files: 1
+  Dockerfile:
+    code: 29
+    comments: 0
+    blanks: 5
+    files: 1
+  Json:
+    code: 11
+    comments: 0
+    blanks: 0
+    files: 2
+  Autoconf:
+    code: 10
+    comments: 0
+    blanks: 1
+    files: 1
+  Svg:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 689
+    blanks: 191
+    files: 4
+  Text:
+    code: 0
+    comments: 269
+    blanks: 29
+    files: 15
+total:
+  code: 58350
+  comments: 10333
+  blanks: 7660
+  files: 157
+---
+date: "2026-12-21"
+repo:
+  name: github.com/stedolan/jq
+  commit: 466ff6070f21ed05786e4e31d0a708a61a3ab2e6
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 5.8
+checks:
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: SECURITY.md:1'
+      - 'Info: Found linked content: SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
+      - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Code-Review
+    score: 7
+    reason: Found 23/30 approved changesets -- score normalized to 7
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Token-Permissions
+    score: 0
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:280'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/ci.yml:353'
+      - 'Warn: no topLevel permission defined: .github/workflows/bsd.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/ci.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/decnum.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/manpage.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/oniguruma.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/scanbuild.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/valgrind.yml:1'
+      - 'Warn: no topLevel permission defined: .github/workflows/website.yml:1'
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: License
+    score: 9
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: COPYING:0'
+      - 'Warn: project license file does not contain an FSF or OSI license.'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: OSSFuzz integration found'
+      - 'Info: CLibFuzzer integration found: tests/jq_fuzz_compile.c:7'
+      - 'Info: CLibFuzzer integration found: tests/jq_fuzz_load_file.c:7'
+      - 'Info: CLibFuzzer integration found: tests/jq_fuzz_parse.c:7'
+      - 'Info: CLibFuzzer integration found: tests/jq_fuzz_parse_extended.c:7'
+      - 'Info: CLibFuzzer integration found: tests/jq_fuzz_parse_stream.c:7'
+  - name: Branch-Protection
+    score: 0
+    reason: branch protection not enabled on development/release branches
+    details:
+      - 'Warn: branch protection not enabled for branch ''master'''
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact jq-1.8.2 not signed: https://api.github.com/repos/jqlang/jq/releases/342331441'
+      - 'Warn: release artifact jq-1.8.1 not signed: https://api.github.com/repos/jqlang/jq/releases/229086848'
+      - 'Warn: release artifact jq-1.8.0 not signed: https://api.github.com/repos/jqlang/jq/releases/222262711'
+      - 'Warn: release artifact jq-1.7.1 not signed: https://api.github.com/repos/jqlang/jq/releases/133804159'
+      - 'Warn: release artifact jq-1.7 not signed: https://api.github.com/repos/jqlang/jq/releases/120201151'
+      - 'Warn: release artifact jq-1.8.2 is not immutable: https://api.github.com/repos/jqlang/jq/releases/342331441'
+      - 'Warn: release artifact jq-1.8.1 is not immutable: https://api.github.com/repos/jqlang/jq/releases/229086848'
+      - 'Warn: release artifact jq-1.8.0 is not immutable: https://api.github.com/repos/jqlang/jq/releases/222262711'
+      - 'Warn: release artifact jq-1.7.1 is not immutable: https://api.github.com/repos/jqlang/jq/releases/133804159'
+      - 'Warn: release artifact jq-1.7 is not immutable: https://api.github.com/repos/jqlang/jq/releases/120201151'
+      - 'Warn: release artifact jq-1.8.2 does not have provenance: https://api.github.com/repos/jqlang/jq/releases/342331441'
+      - 'Warn: release artifact jq-1.8.1 does not have provenance: https://api.github.com/repos/jqlang/jq/releases/229086848'
+      - 'Warn: release artifact jq-1.8.0 does not have provenance: https://api.github.com/repos/jqlang/jq/releases/222262711'
+      - 'Warn: release artifact jq-1.7.1 does not have provenance: https://api.github.com/repos/jqlang/jq/releases/133804159'
+      - 'Warn: release artifact jq-1.7 does not have provenance: https://api.github.com/repos/jqlang/jq/releases/120201151'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/ci.yml:276'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 28 are checked with a SAST tool'
+  - name: Pinned-Dependencies
+    score: 3
+    reason: dependency not pinned by hash detected -- score normalized to 3
+    details:
+      - 'Info: Possibly incomplete results: error parsing shell code: invalid parameter name: .github/workflows/ci.yml:57'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/bsd.yml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/bsd.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/bsd.yml:57: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/bsd.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/bsd.yml:78: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/bsd.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/bsd.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/bsd.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/bsd.yml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/bsd.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/bsd.yml:40: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/bsd.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:250: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:267: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:287: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:289: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:363: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:365: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:82: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:90: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:115: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:147: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:155: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:192: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:195: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:231: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:239: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/decnum.yml:13: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/decnum.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/decnum.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/decnum.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/manpage.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/manpage.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/oniguruma.yml:15: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/oniguruma.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/oniguruma.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/oniguruma.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/oniguruma.yml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/oniguruma.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/oniguruma.yml:69: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/oniguruma.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/scanbuild.yml:13: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/scanbuild.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/scanbuild.yml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/scanbuild.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/valgrind.yml:13: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/valgrind.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/valgrind.yml:35: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/valgrind.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/website.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/website.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/website.yml:31: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/website.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/website.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/jqlang/jq/website.yml/master?enable=pin'
+      - 'Warn: containerImage not pinned by hash: Dockerfile:1: pin your Docker image by updating debian:12-slim to debian:12-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/manpage.yml:33'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/website.yml:26'
+      - 'Info:   4 out of  37 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   6 out of   9 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   1 containerImage dependencies pinned'
+      - 'Info:   0 out of   2 pipCommand dependencies pinned'
+---
