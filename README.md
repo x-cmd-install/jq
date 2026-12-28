@@ -14,14 +14,14 @@ x install jq
 
 ## Code insight
 
-Total: **58,525** lines of code across **105** files in the top 5 languages.
+Total: **58,638** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 30,975 | 7,996 | 3,625 | 46 |
-| Yaml | 19,235 | 52 | 2,749 | 11 |
-| CHeader | 4,195 | 766 | 517 | 33 |
-| Sh | 1,374 | 166 | 200 | 14 |
+| C | 30,996 | 8,007 | 3,627 | 46 |
+| Yaml | 19,264 | 52 | 2,751 | 11 |
+| CHeader | 4,196 | 766 | 517 | 33 |
+| Sh | 1,410 | 169 | 202 | 14 |
 | Happy | 900 | 0 | 71 | 1 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 36,553 · **Forks**: 2,055 · **Open issues**: 2,397 · **Contributors**: 308
+- **Stars**: 36,562 · **Forks**: 2,064 · **Open issues**: 2,398 · **Contributors**: 320
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 832 · **Open PRs**: 145 · **Closed issues**: 2087 · **Open issues**: 310 · **Commits**: 2057
+- **Releases**: 16 · **Merged PRs**: 848 · **Open PRs**: 136 · **Closed issues**: 2090 · **Open issues**: 308 · **Commits**: 2073
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 40 | 53 | 10 | 7 | 62 |
-| last60d | 2026-10-28 | 0 | 57 | 68 | 19 | 13 | 70 |
-| 90d | 2026-09-28 | 0 | 92 | 75 | 29 | 13 | 103 |
-| last180d | 2026-06-30 | 0 | 123 | 79 | 44 | 13 | 128 |
-| 360d | 2026-01-01 | 1 | 166 | 84 | 75 | 19 | 188 |
-| last720d | 2025-01-06 | 3 | 268 | 92 | 145 | 30 | 307 |
+| 30d | 2026-11-28 | 0 | 55 | 44 | 11 | 7 | 78 |
+| last60d | 2026-10-29 | 0 | 73 | 60 | 20 | 13 | 86 |
+| 90d | 2026-09-29 | 0 | 107 | 67 | 30 | 13 | 119 |
+| last180d | 2026-07-01 | 0 | 139 | 70 | 44 | 13 | 144 |
+| 360d | 2026-01-02 | 1 | 182 | 75 | 76 | 18 | 204 |
+| last720d | 2025-01-07 | 3 | 284 | 83 | 146 | 30 | 323 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:52:03Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:30:40Z._
