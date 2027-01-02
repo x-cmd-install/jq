@@ -14,14 +14,14 @@ x install jq
 
 ## Code insight
 
-Total: **58,836** lines of code across **105** files in the top 5 languages.
+Total: **58,866** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 31,056 | 8,022 | 3,632 | 46 |
-| Yaml | 19,271 | 52 | 2,751 | 11 |
+| C | 31,062 | 8,026 | 3,632 | 46 |
+| Yaml | 19,286 | 52 | 2,751 | 11 |
 | CHeader | 4,196 | 766 | 517 | 33 |
-| Sh | 1,520 | 180 | 214 | 14 |
+| Sh | 1,528 | 182 | 213 | 14 |
 | Happy | 897 | 0 | 73 | 1 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `jq-1.8.2` (2026-06-20)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 36,605 · **Forks**: 2,088 · **Open issues**: 2,399 · **Contributors**: 336
+- **Stars**: 36,613 · **Forks**: 2,096 · **Open issues**: 2,401 · **Contributors**: 344
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 871 · **Open PRs**: 143 · **Closed issues**: 2098 · **Open issues**: 301 · **Commits**: 2096
+- **Releases**: 16 · **Merged PRs**: 884 · **Open PRs**: 143 · **Closed issues**: 2099 · **Open issues**: 302 · **Commits**: 2109
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 72 | 52 | 9 | 2 | 101 |
-| last60d | 2026-11-02 | 0 | 89 | 68 | 22 | 11 | 109 |
-| 90d | 2026-10-03 | 0 | 124 | 76 | 31 | 11 | 142 |
-| last180d | 2026-07-05 | 0 | 161 | 79 | 44 | 11 | 167 |
-| 360d | 2026-01-06 | 1 | 205 | 83 | 78 | 16 | 227 |
-| last720d | 2025-01-11 | 3 | 307 | 91 | 149 | 28 | 346 |
+| 30d | 2026-12-03 | 0 | 84 | 50 | 10 | 3 | 114 |
+| last60d | 2026-11-03 | 0 | 98 | 68 | 23 | 12 | 122 |
+| 90d | 2026-10-04 | 0 | 137 | 75 | 32 | 12 | 155 |
+| last180d | 2026-07-06 | 0 | 174 | 79 | 45 | 12 | 180 |
+| 360d | 2026-01-07 | 1 | 218 | 83 | 78 | 17 | 240 |
+| last720d | 2025-01-12 | 3 | 320 | 91 | 150 | 29 | 359 |
 
 ## Release assets
 
@@ -99,25 +99,6 @@ Lowest-scoring checks:
 | [jq-windows-i386.exe](https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-i386.exe) | 1.0 MiB | `native/win/x64` |
 | [sha256sum.txt](https://github.com/jqlang/jq/releases/download/jq-1.8.2/sha256sum.txt) | 2.2 KiB | `other` |
 
-## Distribution status
-
-Reported by **253** distros on [repology.org](https://repology.org/project/jq). **96** are ✅ on the latest upstream release, **143** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.8.2` | ✅ latest |
-| Debian 14 | `1.8.2` | ✅ latest |
-| Debian 13 | `1.7.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.7.1` | ⚠️ outdated |
-| Arch | `1.8.2` | ✅ latest |
-| Homebrew | `1.8.2` | ✅ latest |
-| Fedora rawhide | `1.8.2` | ✅ latest |
-| Nix unstable | `1.8.2` | ✅ latest |
-| Void | `1.8.2` | ✅ latest |
-| Alpine edge | `1.8.2` | ✅ latest |
-| openSUSE Tumbleweed | `1.8.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -127,4 +108,4 @@ Install metadata for jq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:41:57Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:17:58Z._
